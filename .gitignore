@@ -1,0 +1,32 @@
+# Private development area, see _build/README.md
+/_build/
+
+# Local agent installations and personal overrides
+/.agents/
+/.claude/
+/.codex/
+/.github/skills/
+/skills-lock.json
+CLAUDE.local.md
+
+# Credentials
+.env*
+*.pem
+*.key
+auth.json
+config.inc.php
+config.core.php
+
+# Editor, OS and temporary files
+/.vscode/
+/.idea/
+*.code-workspace
+node_modules/
+*.bak
+*.tmp
+*.log
+*.zip
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini

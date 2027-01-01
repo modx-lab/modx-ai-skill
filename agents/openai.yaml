@@ -1,0 +1,4 @@
+interface:
+  display_name: "MODX Revolution"
+  short_description: "Develop and debug MODX 2.x and 3.x projects"
+  default_prompt: "Use $modx to inspect this MODX Revolution project and help with the requested change."
