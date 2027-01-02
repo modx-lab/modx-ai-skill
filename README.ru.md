@@ -47,7 +47,22 @@ npx skills@1.13.1 add modx-lab/modx-ai-skill -a codex claude-code github-copilot
 
 Скилл не пересказывает документацию MODX. В нём ошибки, которые обычно делают агенты, правила против них и готовые решения.
 
-[Вёрстка](references/frontend/markup.md) · [SCSS и экраны](references/frontend/styles.md) · [Классические теги](references/templates/tags.md) · [Fenom](references/templates/fenom.md) · [pdoTools](references/templates/pdotools.md) · [Ресурсы, TV, MIGX](references/content/resources-tv.md) · [Сниппеты, кеш, процессоры](references/php/snippets.md) · [xPDO](references/php/xpdo.md) · [Плагины и события](references/php/plugins.md) · [Формы и почта](references/forms/formit.md) · [miniShop2, MiniShop3](references/shop/minishop.md) · [Поиск и теги](references/site/search.md) · [Контексты, ЧПУ, доступ](references/site/contexts.md) · [2.x и 3.x, миграция](references/server/versions.md)
+| Тема | Что идёт не так без скилла |
+|---|---|
+| [Вёрстка](references/frontend/markup.md) | `<div>` на всё подряд, чанк строки не подходит родителю |
+| [SCSS и экраны](references/frontend/styles.md) | Классы по БЭМ в проекте, где их нет |
+| [Классические теги](references/templates/tags.md) | Вывод, зависящий от пользователя, попадает в кеш без `!` |
+| [Fenom](references/templates/fenom.md) | `{literal}` из Smarty ломает шаблон |
+| [pdoTools](references/templates/pdotools.md) | `limit` по умолчанию 10, без `includeTVs` нет TV |
+| [Ресурсы, TV, MIGX](references/content/resources-tv.md) | Фильтр теряет страницы, где TV равен значению по умолчанию |
+| [Сниппеты, кеш, процессоры](references/php/snippets.md) | Именованная `function` падает при втором вызове |
+| [xPDO](references/php/xpdo.md) | Условие без двоеточия, `id>`, выбирает все строки |
+| [Плагины и события](references/php/plugins.md) | `return` вместо `output()` не отменяет сохранение |
+| [Формы и почта](references/forms/formit.md) | Письмо уходит с адреса посетителя и не проходит SPF |
+| [miniShop2, MiniShop3](references/shop/minishop.md) | Пишется код для бесплатной доставки, хотя есть настройка |
+| [Поиск и теги](references/site/search.md) | Пустой результат поиска показывает все ресурсы |
+| [Контексты, ЧПУ, доступ](references/site/contexts.md) | Доступ проверяют под администратором, а он обходит запреты |
+| [2.x и 3.x, миграция](references/server/versions.md) | Имена классов меняют вслепую и портят сериализованные данные |
 
 ## Правила имён
 
@@ -67,15 +82,17 @@ npx skills@1.13.1 add modx-lab/modx-ai-skill -a codex claude-code github-copilot
 
 ## Готовые рецепты
 
-- **Шаблоны** · [Приёмы для шаблонов](references/templates/template-tricks.md) · [Свои модификаторы](references/templates/output-modifiers.md) · [Даты](references/templates/dates.md)
-- **TV** · [TV в PHP](references/content/tv-php.md) · [Опции и списки](references/content/tv-lists.md) · [Свой тип TV](references/content/custom-tv.md) · [MIGXdb](references/content/migxdb.md)
-- **SEO** · [Дубли, canonical, hreflang](references/site/canonical-urls.md) · [Редиректы и описания](references/site/seo.md)
-- **Запросы** · [JSON и зависимые списки](references/php/ajax.md) · [REST и внешние API](references/php/api.md) · [Детали форм](references/forms/form-parts.md) · [Сессии и CSRF](references/php/sessions.md) · [Загрузка файлов и миниатюры](references/php/files.md) · [RSS и закрытые файлы](references/site/feeds-downloads.md)
-- **Код** · [Готовые плагины](references/php/plugin-examples.md) · [Поиск и массовые правки](references/php/dev-tricks.md) · [Командная строка](references/php/console.md) · [Импорт и экспорт CSV](references/content/import-export.md) · [Элементы в файлах](references/server/static-elements.md)
-- **Админка** · [Виджеты](references/manager/dashboard.md) · [Доступ редактора](references/manager/editor-access.md) · [Form Customization](references/manager/form-customization.md)
-- **Магазин** · [Заказы miniShop2](references/shop/orders.md)
-- **Компоненты** · [Компонент с нуля](references/extras/build-extra.md) · [Страница в админке](references/extras/manager-page.md) · [Сборка пакета](references/extras/build-package.md)
-- **Сервер** · [nginx и Apache](references/server/web-server.md) · [Бэкап и перенос](references/server/maintenance.md)
+| Раздел | Рецепты |
+|---|---|
+| Шаблоны | [Приёмы для шаблонов](references/templates/template-tricks.md) · [Свои модификаторы](references/templates/output-modifiers.md) · [Даты](references/templates/dates.md) |
+| TV | [TV в PHP](references/content/tv-php.md) · [Опции и списки](references/content/tv-lists.md) · [Свой тип TV](references/content/custom-tv.md) · [MIGXdb](references/content/migxdb.md) |
+| SEO | [Дубли, canonical, hreflang](references/site/canonical-urls.md) · [Редиректы и описания](references/site/seo.md) |
+| Запросы | [JSON и зависимые списки](references/php/ajax.md) · [REST и внешние API](references/php/api.md) · [Детали форм](references/forms/form-parts.md) · [Сессии и CSRF](references/php/sessions.md) · [Загрузка файлов и миниатюры](references/php/files.md) · [RSS и закрытые файлы](references/site/feeds-downloads.md) |
+| Код | [Готовые плагины](references/php/plugin-examples.md) · [Поиск и массовые правки](references/php/dev-tricks.md) · [Поиск и замена](references/php/find-replace.md) · [Командная строка](references/php/console.md) · [Импорт и экспорт CSV](references/content/import-export.md) · [Элементы в файлах](references/server/static-elements.md) |
+| Админка | [Виджеты](references/manager/dashboard.md) · [Доступ редактора](references/manager/editor-access.md) · [Form Customization](references/manager/form-customization.md) |
+| Магазин | [Заказы miniShop2](references/shop/orders.md) |
+| Компоненты | [Компонент с нуля](references/extras/build-extra.md) · [Страница в админке](references/extras/manager-page.md) · [Сборка пакета](references/extras/build-package.md) |
+| Сервер | [nginx и Apache](references/server/web-server.md) · [WebP, кеш, боты](references/server/assets.md) · [Бэкап и перенос](references/server/maintenance.md) |
 
 ## Проверка и ограничения
 

@@ -56,6 +56,8 @@ RewriteCond %{HTTP_HOST} !^example\.com$ [NC]
 RewriteRule ^ https://example.com%{REQUEST_URI} [L,R=301]
 ```
 
+WebP, fonts, cache headers, bots: [assets](assets.md).
+
 ## Subfolder `/shop/`
 
 - Apache: `RewriteBase /shop/`.

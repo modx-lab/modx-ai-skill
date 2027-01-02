@@ -34,7 +34,14 @@ tar -czf "$OUT/files.tar.gz" --exclude='./core/cache/*' -C "$SITE" .
 1. In `core/config/config.inc.php` update the database values, `$http_host` and all `*_path` and `*_url` variables.
 2. Update `MODX_CORE_PATH` in `config.core.php` in the site root, `manager/` and `connectors/`.
 3. Delete the contents of `core/cache/`.
-4. Check `site_url`, `base_url` and `http_host` in context settings, media source paths, static element paths, `RewriteBase` in `.htaccess`, `robots.txt`, cron jobs and absolute URLs in content.
+4. Check `site_url`, `base_url` and `http_host` in context settings, media source paths, static element paths, `RewriteBase` in `.htaccess`, `robots.txt`, cron jobs and absolute URLs in content: [replace script](../php/find-replace.md).
+
+For steps 1 and 2, from the site root. Then check the database values by eye:
+
+```bash
+sed -i 's#/old/path#/new/path#g; s#old\.tld#new.tld#g' config.core.php manager/config.core.php \
+  connectors/config.core.php core/config/config.inc.php
+```
 
 On staging, require a password, block indexing and point SMTP at a test server. Turning SMTP off is not enough: PHP `mail()` may still send. Disable cron jobs and payment callbacks.
 

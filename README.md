@@ -47,7 +47,22 @@ Start a new chat in your project and check which guide the agent opens.
 
 The skill does not retell the MODX documentation. It holds the mistakes agents usually make, rules that prevent them, and ready solutions.
 
-[Markup](references/frontend/markup.md) · [SCSS and screens](references/frontend/styles.md) · [Classic tags](references/templates/tags.md) · [Fenom](references/templates/fenom.md) · [pdoTools](references/templates/pdotools.md) · [Resources, TVs, MIGX](references/content/resources-tv.md) · [Snippets, cache, processors](references/php/snippets.md) · [xPDO](references/php/xpdo.md) · [Plugins and events](references/php/plugins.md) · [Forms and mail](references/forms/formit.md) · [miniShop2, MiniShop3](references/shop/minishop.md) · [Search and tags](references/site/search.md) · [Contexts, URLs, access](references/site/contexts.md) · [2.x and 3.x, migration](references/server/versions.md)
+| Topic | What goes wrong without the skill |
+|---|---|
+| [Markup](references/frontend/markup.md) | A `<div>` for everything, a row chunk that does not fit its parent |
+| [SCSS and screens](references/frontend/styles.md) | BEM classes in a project that does not use them |
+| [Classic tags](references/templates/tags.md) | Output that depends on the user gets cached without `!` |
+| [Fenom](references/templates/fenom.md) | `{literal}` from Smarty breaks the template |
+| [pdoTools](references/templates/pdotools.md) | Default `limit` is 10, TVs are missing without `includeTVs` |
+| [Resources, TVs, MIGX](references/content/resources-tv.md) | A filter loses pages whose TV equals its default |
+| [Snippets, cache, processors](references/php/snippets.md) | A named `function` is fatal on the second call |
+| [xPDO](references/php/xpdo.md) | A condition without the colon, `id>`, matches every row |
+| [Plugins and events](references/php/plugins.md) | `return` instead of `output()` does not block a save |
+| [Forms and mail](references/forms/formit.md) | Mail goes out from the visitor’s address and fails SPF |
+| [miniShop2, MiniShop3](references/shop/minishop.md) | Code is written for free delivery that is already a setting |
+| [Search and tags](references/site/search.md) | An empty result list shows all resources |
+| [Contexts, URLs, access](references/site/contexts.md) | Access is tested as an administrator, who bypasses it |
+| [2.x and 3.x, migration](references/server/versions.md) | Class names are replaced blindly and serialized data breaks |
 
 ## Naming
 
@@ -67,15 +82,17 @@ Why `hero-image` breaks in Fenom and which names MODX rejects: [all rules](refer
 
 ## Ready recipes
 
-- **Templates** · [Template tricks](references/templates/template-tricks.md) · [Custom modifiers](references/templates/output-modifiers.md) · [Dates](references/templates/dates.md)
-- **TV** · [TVs in PHP](references/content/tv-php.md) · [Options and lists](references/content/tv-lists.md) · [Custom TV type](references/content/custom-tv.md) · [MIGXdb](references/content/migxdb.md)
-- **SEO** · [Duplicates, canonical, hreflang](references/site/canonical-urls.md) · [Redirects and descriptions](references/site/seo.md)
-- **Requests** · [JSON and dependent selects](references/php/ajax.md) · [REST and external APIs](references/php/api.md) · [Form parts](references/forms/form-parts.md) · [Sessions and CSRF](references/php/sessions.md) · [Uploads and thumbnails](references/php/files.md) · [RSS and protected files](references/site/feeds-downloads.md)
-- **Code** · [Ready plugins](references/php/plugin-examples.md) · [Search and bulk changes](references/php/dev-tricks.md) · [Command line](references/php/console.md) · [CSV import and export](references/content/import-export.md) · [Elements in files](references/server/static-elements.md)
-- **Manager** · [Home widgets](references/manager/dashboard.md) · [Editor access](references/manager/editor-access.md) · [Form Customization](references/manager/form-customization.md)
-- **Shop** · [miniShop2 orders](references/shop/orders.md)
-- **Extras** · [Build an extra](references/extras/build-extra.md) · [Manager page](references/extras/manager-page.md) · [Package](references/extras/build-package.md)
-- **Server** · [nginx and Apache](references/server/web-server.md) · [Backup and moving](references/server/maintenance.md)
+| Section | Recipes |
+|---|---|
+| Templates | [Template tricks](references/templates/template-tricks.md) · [Custom modifiers](references/templates/output-modifiers.md) · [Dates](references/templates/dates.md) |
+| TV | [TVs in PHP](references/content/tv-php.md) · [Options and lists](references/content/tv-lists.md) · [Custom TV type](references/content/custom-tv.md) · [MIGXdb](references/content/migxdb.md) |
+| SEO | [Duplicates, canonical, hreflang](references/site/canonical-urls.md) · [Redirects and descriptions](references/site/seo.md) |
+| Requests | [JSON and dependent selects](references/php/ajax.md) · [REST and external APIs](references/php/api.md) · [Form parts](references/forms/form-parts.md) · [Sessions and CSRF](references/php/sessions.md) · [Uploads and thumbnails](references/php/files.md) · [RSS and protected files](references/site/feeds-downloads.md) |
+| Code | [Ready plugins](references/php/plugin-examples.md) · [Search and bulk changes](references/php/dev-tricks.md) · [Find and replace](references/php/find-replace.md) · [Command line](references/php/console.md) · [CSV import and export](references/content/import-export.md) · [Elements in files](references/server/static-elements.md) |
+| Manager | [Home widgets](references/manager/dashboard.md) · [Editor access](references/manager/editor-access.md) · [Form Customization](references/manager/form-customization.md) |
+| Shop | [miniShop2 orders](references/shop/orders.md) |
+| Extras | [Build an extra](references/extras/build-extra.md) · [Manager page](references/extras/manager-page.md) · [Package](references/extras/build-package.md) |
+| Server | [nginx and Apache](references/server/web-server.md) · [WebP, cache, bots](references/server/assets.md) · [Backup and moving](references/server/maintenance.md) |
 
 ## Checks and limitations
 

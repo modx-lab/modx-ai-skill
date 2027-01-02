@@ -58,3 +58,4 @@ Write a class or plugin only for rules the form does not have. If a field is mis
 
 - Keys are `table|field:method`: `ms|price:number`, `resource|parent:parents`, `tv|color`, `msoption|size`.
 - Keep the wrapper `#mse2_mfilter` with `[[+filters]]` and `[[+results]]`.
+- Results are replaced by AJAX. Restart sliders or scroll to the list in `$(document).on('mse2_load', function () { ... })`. Bind it once, not inside a `change` handler, or it runs more times after each click.

@@ -12,9 +12,12 @@ pdoTools chunks use Fenom by default. Page templates need `pdotools_fenom_parser
 | ``[[$product_card? &id=`15`]]`` | `{'product_card' \| chunk : ['id' => 15]}` |
 | ``[[!Name? &limit=`5`]]`` | `{'!Name' \| snippet : ['limit' => 5]}` |
 | `[[~15]]` | `{15 \| url}` |
+| `[[~[[+id]]]]` | `{$id \| url}` |
+| Field or TV of another page | `{$parent \| resource : 'pagetitle'}` |
 | `[[%shop.empty]]` | `{'shop.empty' \| lexicon}` |
 
 - `{$pagetitle}` is the row, `{$_modx->resource.pagetitle}` is the open page.
+- Modifiers chain. Link to the parent of a page whose ID is in a placeholder: `{'my.id' | placeholder | resource : 'parent' | url}`.
 - `?:` replaces empty and `0`. `!:` replaces only a missing value.
 - Do not put braces inside an expression: `{15 | resource : 'faq' | fromJSON}`.
 - An unknown modifier is called as a snippet; a typo returns the value unchanged.

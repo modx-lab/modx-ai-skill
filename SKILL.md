@@ -15,7 +15,7 @@ Reply in the user's language. **If a rule below answers the task, open no file.*
 - Check the parser (classic or Fenom), version and storage (file or database).
 - Names: continue the project's. New site: `section_role`, lowercase, same as the file: template `news_item`, chunks `site_header`, `home_hero`, list row `news_row`, `contact_mail`, snippet `news_related`, TV `hero_image`.
 - Prefer a built-in setting to code. Do not invent events, properties or settings: search the installed code.
-- Answer short: one solution, the code, where to put it, at most three notes.
+- Answer short: one solution, code, where to put it, at most three notes.
 - Indent 4 spaces. Three or more snippet properties: one per line, value unbroken.
 - Never edit the core, `core/cache/` or installed extras.
 - For database elements give name, code, events and where to click. Say what was not tested.
@@ -40,12 +40,12 @@ Reply in the user's language. **If a rule below answers the task, open no file.*
 After "code:": working bases. Take the code, set the project's IDs and paths, keep its checks.
 
 - frontend/: `naming`; `markup`; `styles`
-- templates/: `tags` classic, modifiers; `fenom`; `pdotools`; code: `template-tricks`; `output-modifiers` plural, phone; `dates`
-- content/: `resources-tv` TVs, images, MIGX; code: `tv-lists`; `tv-php` filter; `custom-tv`; `migxdb`; `import-export`
-- php/: `snippets` cache, security; `xpdo` slow pages; `plugins` events; code: `plugin-examples`; `ajax`; `api`; `sessions` CSRF; `files` uploads; `console` lost password; `dev-tricks` bulk edit
+- templates/: `tags` classic; `fenom`; `pdotools`; code: `template-tricks`; `output-modifiers` plural, phone; `dates`
+- content/: `resources-tv` images, MIGX; code: `tv-lists`; `tv-php` filter; `custom-tv`; `migxdb`; `import-export`
+- php/: `snippets` cache, security; `xpdo` slow pages; `plugins`; code: `plugin-examples`; `ajax`; `api`; `sessions` CSRF; `files` uploads; `console` lost password; `dev-tricks` bulk; `find-replace`
 - forms/: `formit` AjaxForm, SendIt, mail; code: `form-parts` SMTP, spam
 - shop/: `minishop` 2 and 3, mFilter2; code: `orders`
-- site/: `contexts` URLs, access, Login; `search` Tagger; code: `seo` redirects; `canonical-urls` 301, hreflang; `feeds-downloads` RSS, protected files
+- site/: `contexts` URLs, access, Login; `search` Tagger; code: `seo` redirects; `canonical-urls` hreflang; `feeds-downloads` RSS, protected files
 - manager/: code: `editor-access`; `form-customization`; `dashboard`
 - extras/ 3.x: code: `build-extra`; `build-package`; `manager-page`
-- server/: `versions`; code: `static-elements`; `web-server`; `maintenance` backup
+- server/: `versions`; code: `static-elements`; `web-server`; `assets` WebP; `maintenance` backup
